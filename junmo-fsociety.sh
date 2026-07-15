@@ -1,6 +1,6 @@
 #!/bin/bash
-# CamPhish v2.0
-# Powered by TechChip
+# Junmo-Fsociety v2.0
+# Powered by Junmo
 
 # Windows compatibility check
 if [[ "$(uname -a)" == *"MINGW"* ]] || [[ "$(uname -a)" == *"MSYS"* ]] || [[ "$(uname -a)" == *"CYGWIN"* ]] || [[ "$(uname -a)" == *"Windows"* ]]; then
@@ -30,16 +30,12 @@ trap 'printf "\n";stop' 2
 
 banner() {
 clear
-printf "\e[1;92m  _______  _______  _______  \e[0m\e[1;77m_______          _________ _______          \e[0m\n"
-printf "\e[1;92m (  ____ \(  ___  )(       )\e[0m\e[1;77m(  ____ )|\     /|\__   __/(  ____ \|\     /|\e[0m\n"
-printf "\e[1;92m | (    \/| (   ) || () () |\e[0m\e[1;77m| (    )|| )   ( |   ) (   | (    \/| )   ( |\e[0m\n"
-printf "\e[1;92m | |      | (___) || || || |\e[0m\e[1;77m| (____)|| (___) |   | |   | (_____ | (___) |\e[0m\n"
-printf "\e[1;92m | |      |  ___  || |(_)| |\e[0m\e[1;77m|  _____)|  ___  |   | |   (_____  )|  ___  |\e[0m\n"
-printf "\e[1;92m | |      | (   ) || |   | |\e[0m\e[1;77m| (      | (   ) |   | |         ) || (   ) |\e[0m\n"
-printf "\e[1;92m | (____/\| )   ( || )   ( |\e[0m\e[1;77m| )      | )   ( |___) (___/\____) || )   ( |\e[0m\n"
-printf "\e[1;92m (_______/|/     \||/     \|\e[0m\e[1;77m|/       |/     \|\_______/\_______)|/     \|\e[0m\n"
-printf " \e[1;93m CamPhish Ver 2.0 \e[0m \n"
-printf " \e[1;77m www.techchip.net | youtube.com/techchipnet \e[0m \n"
+printf "\e[1;92m       ____  ___  ____  _______      ____________  _____________________  __ \e[0m\n"
+printf "\e[1;92m   __ / / / / / |/ /  |/  / __ \____/ __/ __/ __ \/ ___/  _/ __/_  __/\ \/ / \e[0m\n"
+printf "\e[1;92m  / // / /_/ /    / /|_/ / /_/ /___/ _/_\ \/ /_/ / /___/ // _/  / /    \  /  \e[0m\n"
+printf "\e[1;92m  \___/\____/_/|_/_/  /_/\____/   /_/ /___/\____/\___/___/___/ /_/     /_/   \e[0m\n"
+printf "\e[1;93m Junmo-Fsociety Ver 2.0 \e[0m \n"
+printf "\e[1;77m www.junmofsociety.net | facebook.com/junmofsociety \e[0m \n"
 
 printf "\n"
 
